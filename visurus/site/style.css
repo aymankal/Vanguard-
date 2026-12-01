@@ -115,7 +115,10 @@ p { margin: 0 0 1em; }
 
 /* Team */
 .person { display: grid; grid-template-columns: 88px 1fr; gap: 24px; align-items: start; }
-.avatar { width: 88px; height: 88px; border-radius: 50%; background: var(--navy); color: var(--accent); display: grid; place-items: center; font: 600 1.6rem/1 var(--serif); }
+.avatar { width: 88px; height: 88px; border-radius: 50%; background: var(--navy); object-fit: cover; }
+.logo-box { height: 56px; display: flex; align-items: center; margin-bottom: 18px; }
+.logo-box img { max-height: 56px; max-width: 160px; width: auto; height: auto; object-fit: contain; }
+.video { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: var(--radius); background: var(--navy); }
 .person .role { font-weight: 600; margin-bottom: 4px; }
 .person .role2 { color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 14px; }
 

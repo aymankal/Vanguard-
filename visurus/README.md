@@ -38,8 +38,9 @@ visurus/
 5. Keep the redirects live for at least 12 months.
 6. Update the links that point to the old site: the LvlUp portfolio listing, the LinkedIn showcase page, Calendly, email signatures and the Boardy profile.
 
+## Temporary asset proxy (fix soon)
+Team photos, partner logos, the OG image and the Vanguard Services video are not in this repo yet. `site/vercel.json` rewrites any `/assets/*` path that's missing from the repo to the earlier Codex deployment (`visurus-9yfv8p2qa-frontier-alliance.vercel.app`). Copy that build's `assets/` folder (team/, partners/, video/, og-image.jpg) into `site/assets/` and delete the rewrite. Vercel can purge old deployments under its retention policy, and the images would then break.
+
 ## Still to provide
-- Team photos (the site uses monogram avatars for now) and partner logos (currently text cards).
-- Vanguard Services overview video, if wanted. The old site hosted it on ChatGPT Sites.
 - Accelerator cohort dates, fees and terms. The site currently says these are shared during the review call.
 - Confirm the investor network figure: the old site says 2,500+ on the homepage and 2,000+ on the partners page. Visurus uses 2,500+.

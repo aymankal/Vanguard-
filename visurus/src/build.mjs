@@ -33,7 +33,7 @@ const ORG = {
   name: 'Visurus',
   alternateName: 'Vanguard Ventures',
   url: `${DOMAIN}/`,
-  logo: `${DOMAIN}/assets/logo.png`,
+  logo: `${DOMAIN}/assets/apple-touch-icon.png`,
   description: 'Operator-led venture platform: a curated founder network, an eight-week go-to-market accelerator, and a micro-fund in formation.',
   foundingDate: '2026',
   founder: { '@type': 'Person', name: 'Ayman W. Khalil', sameAs: LINKEDIN },
@@ -73,13 +73,11 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${DOMAIN}/assets/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="${DOMAIN}/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
-<meta name="twitter:image" content="${DOMAIN}/assets/og-image.png">
+<meta name="twitter:image" content="${DOMAIN}/assets/og-image.jpg">
 <link rel="stylesheet" href="/style.css">
 <script defer src="/script.js"></script>
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>
@@ -202,6 +200,13 @@ pages.push({
 </section>
 
 ${caseStudy}
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal"><p class="eyebrow">Inside Vanguard Services</p><h2>Meet the operating engine</h2><p>A two-minute overview of Vanguard Services S.A.L.’s outsourcing, sales, and market expansion work.</p></div>
+    <video class="video" controls playsinline preload="none" width="1024" height="576" poster="/assets/video/vanguard-services-overview.webp"><source src="/assets/video/vanguard-services-overview.mp4" type="video/mp4"><a href="/assets/video/vanguard-services-overview.mp4">Download the Vanguard Services overview video</a></video>
+  </div>
+</section>
 
 <section class="section dark">
   <div class="wrap">
@@ -415,6 +420,7 @@ ${ctaBand('Start a conversation.', 'Share your thesis, stage, geography, or a po
 });
 
 /* ---------- Partners ---------- */
+const LOGOS = {"HubSpot for Startups": "hubspot-startups", "Microsoft for Startups": "microsoft-startups", "Adobe": "adobe", "Deel": "deel", "Zapier": "zapier", "LvlUp Labs": "lvlup-labs", "LvlUp Innovation Alliance": "lvlup-innovation-alliance", "Global Capital Partners": "global-capital-partners", "Alumni Ventures": "alumni-ventures", "Virtual VC Conf 2027": "vc-conf", "Boardy": "boardy", "Kjøller": "kjoller"};
 const partners = [
   ['Startups partner', 'HubSpot for Startups', 'Visurus founders can explore the HubSpot for Startups program alongside the CRM structure, lead management, and revenue workflows their business needs.', 'https://www.hubspot.com/startups/partners', 'Explore HubSpot for Startups'],
   ['Program participant', 'Microsoft for Startups', 'Vanguard participates in Microsoft for Startups, with access to Azure resources and tools for building and testing AI-enabled workflows.', 'https://www.microsoft.com/en-us/startups', 'Explore Microsoft for Startups'],
@@ -448,7 +454,7 @@ pages.push({
 <section class="section">
   <div class="wrap">
     <div class="grid grid-3">
-      ${partners.map(([tag, name, text, href, label]) => `<article class="card partner reveal"><span class="tag">${tag}</span><h3>${name}</h3><p>${text}</p>${href ? `<a href="${href}"${href.startsWith('http') ? ' rel="noopener"' : ''}>${label}</a>` : ''}</article>`).join('\n      ')}
+      ${partners.map(([tag, name, text, href, label]) => `<article class="card partner reveal">${LOGOS[name] ? `<div class="logo-box"><img src="/assets/partners/${LOGOS[name]}.webp" alt="" loading="lazy" decoding="async"></div>` : ''}<span class="tag">${tag}</span><h3>${name}</h3><p>${text}</p>${href ? `<a href="${href}"${href.startsWith('http') ? ' rel="noopener"' : ''}>${label}</a>` : ''}</article>`).join('\n      ')}
     </div>
     <p class="form-note" style="margin-top:28px">Program benefits and software offers depend on each provider’s eligibility criteria and terms. Each relationship is described by its specific role.</p>
   </div>
@@ -458,11 +464,11 @@ ${ctaBand('Partner with Visurus.', 'Corporates, programs, and investors: tell us
 
 /* ---------- About ---------- */
 const team = [
-  ['AK', 'Ayman W. Khalil', 'Founder, Visurus', 'Co-Founder & General Director, Vanguard Services S.A.L.', 'Ayman co-founded Vanguard Services S.A.L. and serves as its General Director. His background is in B2B sales, from outbound prospecting and closing to leading sales teams. At Visurus he leads deal sourcing, founder evaluation, and investor relationships across MENA and international markets. He is a Venture Capitalist in Residence at LvlUp Ventures and a Deal Partner and Advisory Board Member at Boardy.', LINKEDIN],
-  ['SA', 'Sarah Al Atrash', 'Venture Associate', 'Head of Business Development, Vanguard Services S.A.L.', 'Sarah leads business development at Vanguard Services, building client relationships and growing the company’s presence in the United States and Europe. At Visurus she supports founder relationships and venture initiatives, bringing a business development lens to target customers, sales priorities, and routes to market.', null],
-  ['RZ', 'Dr. Rassem Zok', 'Co-Founder & Board Member, Vanguard Services', '', 'Rassem brings more than three decades in capital markets, investment banking, and asset management. He led Standard Bank Group’s Middle East and North Africa business and held senior investment banking roles at Merrill Lynch and J.P. Morgan. He studied economics at the London School of Economics and earned a PhD in economics at Sciences Po Paris.', null],
-  ['WS', 'Dr. Wissam El Solh', 'Co-Founder & Executive Chairman, Vanguard Services', '', 'An entrepreneur and investor across technology, energy, finance, and hospitality in the Middle East, Wissam began his career as a World Bank consultant. He holds a PhD in economics from Sciences Po Paris and an MBA from George Washington University.', null],
-  ['IM', 'Ismat Mjalled', 'Co-Founder & COO, Vanguard Services', '', 'Ismat oversees day-to-day service delivery at Vanguard Services. He has more than five years leading call center operations serving U.S. markets and has managed teams of more than 30 agents.', null],
+  ['ayman-khalil', 'Ayman W. Khalil', 'Founder, Visurus', 'Co-Founder & General Director, Vanguard Services S.A.L.', 'Ayman co-founded Vanguard Services S.A.L. and serves as its General Director. His background is in B2B sales, from outbound prospecting and closing to leading sales teams. At Visurus he leads deal sourcing, founder evaluation, and investor relationships across MENA and international markets. He is a Venture Capitalist in Residence at LvlUp Ventures and a Deal Partner and Advisory Board Member at Boardy.', LINKEDIN],
+  ['sara-al-atrash', 'Sarah Al Atrash', 'Venture Associate', 'Head of Business Development, Vanguard Services S.A.L.', 'Sarah leads business development at Vanguard Services, building client relationships and growing the company’s presence in the United States and Europe. At Visurus she supports founder relationships and venture initiatives, bringing a business development lens to target customers, sales priorities, and routes to market.', null],
+  ['rassem-el-zaouk', 'Dr. Rassem Zok', 'Co-Founder & Board Member, Vanguard Services', '', 'Rassem brings more than three decades in capital markets, investment banking, and asset management. He led Standard Bank Group’s Middle East and North Africa business and held senior investment banking roles at Merrill Lynch and J.P. Morgan. He studied economics at the London School of Economics and earned a PhD in economics at Sciences Po Paris.', null],
+  ['wissam-el-solh-refined', 'Dr. Wissam El Solh', 'Co-Founder & Executive Chairman, Vanguard Services', '', 'An entrepreneur and investor across technology, energy, finance, and hospitality in the Middle East, Wissam began his career as a World Bank consultant. He holds a PhD in economics from Sciences Po Paris and an MBA from George Washington University.', null],
+  ['ismat-mjalled', 'Ismat Mjalled', 'Co-Founder & COO, Vanguard Services', '', 'Ismat oversees day-to-day service delivery at Vanguard Services. He has more than five years leading call center operations serving U.S. markets and has managed teams of more than 30 agents.', null],
 ];
 pages.push({
   file: 'about.html', path: '/about', crumb: 'About',
@@ -487,7 +493,7 @@ pages.push({
   <div class="wrap">
     <div class="section-head reveal"><p class="eyebrow">Team</p><h2>The people behind Visurus</h2></div>
     <div class="grid grid-2">
-      ${team.map(([ini, name, role, role2, bio, li]) => `<article class="card person reveal"><div class="avatar" aria-hidden="true">${ini}</div><div><h3>${name}</h3><p class="role">${role}</p>${role2 ? `<p class="role2">${role2}</p>` : '<p class="role2"></p>'}<p>${bio}</p>${li ? `<a href="${li}" rel="noopener">LinkedIn profile</a>` : ''}</div></article>`).join('\n      ')}
+      ${team.map(([img, name, role, role2, bio, li]) => `<article class="card person reveal"><img class="avatar" src="/assets/team/${img}.webp" alt="${name}" width="88" height="88" loading="lazy" decoding="async"><div><h3>${name}</h3><p class="role">${role}</p>${role2 ? `<p class="role2">${role2}</p>` : '<p class="role2"></p>'}<p>${bio}</p>${li ? `<a href="${li}" rel="noopener">LinkedIn profile</a>` : ''}</div></article>`).join('\n      ')}
     </div>
   </div>
 </section>
