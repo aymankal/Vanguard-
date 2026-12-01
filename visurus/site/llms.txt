@@ -1,0 +1,19 @@
+# Visurus
+
+> Operator-led venture platform based in Beirut, Lebanon. Formerly Vanguard Ventures. Visurus combines a curated founder network, an eight-week go-to-market (GTM) accelerator, and a micro-fund in formation. It evaluates pre-seed and seed B2B founders through real-world sales performance before deploying capital, using the sales operation of its parent company, Vanguard Services S.A.L.
+
+Focus: pre-seed and seed; B2B AI, SaaS, FinTech, technology-enabled services; MENA and North America.
+Founder: Ayman W. Khalil. Program company of LvlUp Labs (LvlUp Ventures).
+Contact: ayman@vanguardservicesvc.com
+
+## Pages
+- [Visurus | Operator-led venture platform](https://visurus.com/): Visurus backs pre-seed and seed B2B founders after proving traction in an eight-week go-to-market accelerator run by real sales operators.
+- [8-week GTM accelerator | Visurus](https://visurus.com/accelerator): An eight-week go-to-market accelerator for pre-seed and seed B2B founders, run with Vanguard Services’ working sales teams.
+- [Founder network | Visurus](https://visurus.com/network): A curated network of pre-seed and seed B2B founders, operators, and investors across MENA and North America.
+- [Micro-fund in formation | Visurus](https://visurus.com/fund): Visurus is forming a micro-fund to back founders who prove go-to-market traction in its accelerator. Register interest.
+- [For investors | Visurus](https://visurus.com/investors): Deal sourcing, commercial diligence, and portfolio growth support for VC firms and family offices, backed by accelerator-tested traction data.
+- [Partners & programs | Visurus](https://visurus.com/partners): The partner programs and venture relationships across the Visurus network, from HubSpot and Microsoft for Startups to LvlUp Ventures.
+- [About & team | Visurus](https://visurus.com/about): Visurus is the operator-led venture platform of Vanguard Services S.A.L., formerly Vanguard Ventures. Meet the team.
+- [Apply to the accelerator | Visurus](https://visurus.com/apply): Apply to the Visurus founder network and eight-week go-to-market accelerator for pre-seed and seed B2B founders.
+- [Contact | Visurus](https://visurus.com/contact): Contact Visurus about the accelerator, investor engagements, the micro-fund, or a partnership.
+- [Privacy notice | Visurus](https://visurus.com/privacy): How Visurus handles applications, enquiries, and the external services used on this website.
