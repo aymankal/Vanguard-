@@ -1,4 +1,4 @@
-# Visurus website (visurus.com)
+# Visurus website (visurus.space)
 
 Static site for Visurus, the operator-led venture platform (formerly Vanguard Ventures). Plain HTML, CSS and JS, with no framework and no build step on Vercel.
 
@@ -14,27 +14,27 @@ visurus/
 3. Commit and push. The Vercel project `visurus` deploys `visurus/site`.
 
 ## Config (top of `src/build.mjs`)
-- `DOMAIN`: https://visurus.com (canonical, apex). `www` redirects to apex at the Vercel domain level.
+- `DOMAIN`: https://visurus.space (canonical, apex). `www` redirects to apex at the Vercel domain level.
 - `FORM`: FormSubmit endpoint, the same one the old Vanguard Ventures site used. It forwards to ayman@vanguardservicesvc.com.
 - `CALENDLY`, `EMAIL`, `LINKEDIN`.
 
 ## Redirects (`site/vercel.json`)
 - `/founders` → `/accelerator` (301).
-- Requests arriving with host `vanguardservicesvc.com` or `www.vanguardservicesvc.com` → `https://visurus.com/<same path>` (301), with `/founders` mapped to `/accelerator`.
+- Requests arriving with host `vanguardservicesvc.com` or `www.vanguardservicesvc.com` → `https://visurus.space/<same path>` (301), with `/founders` mapped to `/accelerator`.
   These rules only fire once those hostnames are attached to this project (see the go-live checklist).
 - The contact form reads `?interest=Founder|Investor|Partner`, so old deep links still preselect the right option.
 
 ## Go-live checklist
-1. DNS for visurus.com: point the nameservers to `ns1.vercel-dns.com` / `ns2.vercel-dns.com`, or set apex A records `216.150.1.1` + `216.150.16.1` and `www` CNAME `edb72f0cbe486385.vercel-dns-016.com.`
-2. Confirm https://visurus.com serves the site and every page returns 200.
+1. DNS for visurus.space (registered at Namecheap). Recommended: Namecheap → Domain List → visurus.space → Nameservers → Custom DNS → `ns1.vercel-dns.com`, `ns2.vercel-dns.com`. Alternative: keep Namecheap DNS and set apex A records `216.150.1.1` + `216.150.16.1`, and `www` CNAME `cd0af16870e2cd1e.vercel-dns-016.com.`. Both domains are already attached to the Vercel project `visurus`, with www 308 → apex.
+2. Confirm https://visurus.space serves the site and every page returns 200.
 3. Cutover of the old domain. `vanguardservicesvc.com` is currently served by ChatGPT Sites (apex A records `172.66.3.26` and `162.159.143.30` in Vercel DNS).
    - Move `vanguardservicesvc.com` and `www.vanguardservicesvc.com` from project `vanguard-services-vc` to project `visurus`.
    - Delete the two ChatGPT Sites A records so the apex resolves to Vercel.
    - Leave `scout.vanguardservicesvc.com` on `vanguard-services-vc` (Scout Desk app). Do not touch the MX/SPF/DMARC/autodiscover records (Microsoft 365 mail).
-   - Test: `curl -I https://vanguardservicesvc.com/founders` should return 301 to `https://visurus.com/accelerator`.
+   - Test: `curl -I https://vanguardservicesvc.com/founders` should return 301 to `https://visurus.space/accelerator`.
 4. Google Search Console:
-   - Add the domain property `visurus.com` (DNS TXT verification) and submit `https://visurus.com/sitemap.xml`.
-   - Use Change of Address from `vanguardservicesvc.com` to `visurus.com`.
+   - Add the domain property `visurus.space` (DNS TXT verification) and submit `https://visurus.space/sitemap.xml`.
+   - Use Change of Address from `vanguardservicesvc.com` to `visurus.space`.
 5. Keep the redirects live for at least 12 months.
 6. Update the links that point to the old site: the LvlUp portfolio listing, the LinkedIn showcase page, Calendly, email signatures and the Boardy profile.
 

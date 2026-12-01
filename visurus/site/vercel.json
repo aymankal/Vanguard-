@@ -10,7 +10,7 @@
           "value": "(www\\.)?vanguardservicesvc\\.com"
         }
       ],
-      "destination": "https://visurus.com/",
+      "destination": "https://visurus.space/",
       "permanent": true
     },
     {
@@ -21,7 +21,7 @@
           "value": "(www\\.)?vanguardservicesvc\\.com"
         }
       ],
-      "destination": "https://visurus.com/accelerator",
+      "destination": "https://visurus.space/accelerator",
       "permanent": true
     },
     {
@@ -32,7 +32,7 @@
           "value": "(www\\.)?vanguardservicesvc\\.com"
         }
       ],
-      "destination": "https://visurus.com/:path*",
+      "destination": "https://visurus.space/:path*",
       "permanent": true
     },
     {

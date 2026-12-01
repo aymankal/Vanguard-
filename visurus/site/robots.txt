@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://visurus.com/sitemap.xml
+Sitemap: https://visurus.space/sitemap.xml

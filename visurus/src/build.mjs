@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'site');
-const DOMAIN = 'https://visurus.com';
+const DOMAIN = 'https://visurus.space';
 const CALENDLY = 'https://calendly.com/aymankal';
 const EMAIL = 'ayman@vanguardservicesvc.com';
 const FORM = 'https://formsubmit.co/0cb615192f1e472518f5b246fa9450be';
@@ -631,7 +631,7 @@ pages.push({
 pages.push({
   file: '404.html', path: '/404', noindex: true,
   title: 'Page not found | Visurus',
-  description: 'This page doesn’t exist on visurus.com.',
+  description: 'This page doesn’t exist on visurus.space.',
   body: `<section class="section"><div class="wrap prose"><p class="eyebrow">404</p><h1>Page not found</h1><p class="lead">The page you’re looking for doesn’t exist or has moved. Vanguard Ventures is now Visurus.</p><div class="actions"><a class="button" href="/">Go to the homepage</a><a class="button ghost" href="/contact">Contact us</a></div></div></section>`,
 });
 
